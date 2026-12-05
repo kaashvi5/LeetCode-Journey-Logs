@@ -308,6 +308,7 @@ Consistency beats talent when talent doesn’t show up daily.
 | [0094-binary-tree-inorder-traversal](https://github.com/kaashvi5/LeetCode-Challenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0143-reorder-list) |
 | [0173-binary-search-tree-iterator](https://github.com/kaashvi5/LeetCode-Challenge/tree/master/0173-binary-search-tree-iterator) |
+| [0234-palindrome-linked-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0234-palindrome-linked-list) |
 | [0654-maximum-binary-tree](https://github.com/kaashvi5/LeetCode-Challenge/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0678-valid-parenthesis-string) |
 | [1096-brace-expansion-ii](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/1096-brace-expansion-ii) |
@@ -467,6 +468,7 @@ Consistency beats talent when talent doesn’t show up daily.
 | [0143-reorder-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0234-palindrome-linked-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0234-palindrome-linked-list) |
 | [0349-intersection-of-two-arrays](https://github.com/kaashvi5/LeetCode-Challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0455-assign-cookies) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kaashvi5/LeetCode-Challenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -569,6 +571,7 @@ Consistency beats talent when talent doesn’t show up daily.
 | [0147-insertion-sort-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0234-palindrome-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kaashvi5/LeetCode-Challenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/kaashvi5/LeetCode-Challenge/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -584,6 +587,7 @@ Consistency beats talent when talent doesn’t show up daily.
 | [0060-permutation-sequence](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0060-permutation-sequence) |
 | [0143-reorder-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0234-palindrome-linked-list) |
 | [0486-predict-the-winner](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/kaashvi5/LeetCode-Journey-Logs/tree/master/1922-count-good-numbers) |
